@@ -1,0 +1,8 @@
+body {
+    font-family: "Comic Relief", sans-serif;
+    background-color: black;
+    color: pink;
+
+    max-width: fit-content;
+    margin: auto;
+}
