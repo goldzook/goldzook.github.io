@@ -12,11 +12,13 @@ body {
 
 p {
     margin: 0.4em 0;
+    max-width: 60ch;
 }
 
 footer {
     margin-top: 8em;
     font-size: 0.8rem;
+    color: lightpink;
 }
 
 .spacer {
