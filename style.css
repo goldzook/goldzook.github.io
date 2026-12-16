@@ -6,3 +6,7 @@ body {
     max-width: fit-content;
     margin: auto;
 }
+
+p {
+    margin: 0.4em 0;
+}
