@@ -14,6 +14,10 @@ body {
     background-size: 32px;
 }
 
+h2 {
+    margin-top: 2em;
+}
+
 p {
     margin: 0.4em 0;
     max-width: 60ch;
@@ -25,6 +29,6 @@ footer {
     color: gray;
 }
 
-.spacer {
-    margin-top: 2em;
+nav {
+    margin-top: 4em;
 }
