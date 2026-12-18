@@ -46,18 +46,18 @@ footer {
     justify-content: center;
     padding: 0 0.75em;
     margin-top: 0;
-    background: #8038cc;
+    background: #B7EBC3;
 }
 
 .site-nav a {
     padding: 0.4em 1em;
-    border-left: 2px solid pink;
-    background: #8038cc;
-    color: white;
+    border-left: 2px solid #7D9685;
+    background: #B7EBC3;
+    color: #7D9685;
     text-decoration: none;
     font-size: 1.2rem;
 }
 
 .site-nav a:last-child {
-    border-right: 2px solid pink;
+    border-right: 2px solid #7D9685;
 }
