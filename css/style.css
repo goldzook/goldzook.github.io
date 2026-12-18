@@ -47,6 +47,7 @@ footer {
     padding: 0 0.75em;
     margin-top: 0;
     background: #B7EBC3;
+    border-bottom: 2px solid black;
 }
 
 .site-nav a {
@@ -60,4 +61,19 @@ footer {
 
 .site-nav a:last-child {
     border-right: 2px solid #7D9685;
+}
+
+.site-nav a:hover {
+    background: #7D9685;
+    color: #B7EBC3;
+}
+
+.site-nav::before,
+.site-nav::after {
+    content: "★ " / "";
+    color: #7D9685;
+    padding: 0em .5em;
+    font-size: 1.8em;
+    display: inline-flex;
+    align-items: center;
 }
